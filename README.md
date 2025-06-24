@@ -61,8 +61,10 @@ Others :
 ## 𝗦𝘁𝗮𝘁𝘀
 
 <div align="center">
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pimnapat25)](https://github.com/anuraghazra/github-readme-stats)]
-  <img src="https://github-readme-stats.vercel.app/api?username=Pimnapat25&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pimnapat25)
+
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pimnapat25&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false)
+
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Pimnapat25&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=4&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
 </div>
 
