@@ -25,7 +25,6 @@ Each repo is a one-page write-up (question, baseline, method, results, what didn
 | Fresh-market demand forecasting (Super AI S5) | 7 forecasting models compared on a 21-day holdout; Chronos + WaveNet ensemble had the lowest validation MAE (**12.49** vs **18.98** for the tabular model); 1st Runner-up | [write-up and code](https://github.com/Pimnapat25/fresh-market-demand-forecasting) |
 | Thai sales-call compliance (SCBX Audio Hackathon) | Thai ASR, then LLM extraction and multi-task classifiers for 6 checklist items; 2nd Runner-up | [write-up and code](https://github.com/Pimnapat25/thai-sales-call-compliance) |
 | Liver fibrosis from elastography (CU & AIAT) | CNN regressors (ImageNet and RadImageNet) and a MedGemma LoRA run; 2nd Runner-up | [write-up and code](https://github.com/Pimnapat25/liver-fibrosis-te-regression) |
-| Red-teaming Thai LLMs (NECTEC) | Method and failure taxonomy for five Thai LLMs; 1st Runner-up | [write-up](https://github.com/Pimnapat25/thai-llm-redteam-notes) |
 
 Released models: Thai Whisper fine-tunes and CTranslate2 conversions on [Hugging Face (PogusTheWhisper)](https://huggingface.co/PogusTheWhisper).
 
