@@ -39,7 +39,7 @@ Released models: Thai Whisper fine-tunes and CTranslate2 conversions on [Hugging
 - NECTEC AI Benchmark 2025, Online Meeting Transcription: 7th nationally, 1 of 5 finalists
 - SCBX Audio Understanding Hackathon, 2nd Runner-up
 - CU Liver Fibrosis Severity Prediction, 2nd Runner-up
-- InnovestX CEO AI Project Award, 1st Runner-up (team project)
+- InnovestX CEO AI Project Award, 1st Runner-up (individual project)
 
 ## 𝗠𝘆 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸
 
