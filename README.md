@@ -21,7 +21,7 @@ Each repo is a one-page write-up (question, baseline, method, results, what didn
 | Project | Result | Links |
 |---|---|---|
 | Thai meeting ASR (NECTEC AI Benchmark 2025) | Full Whisper fine-tune with noise augmentation: WER about 20% (baseline) to **14.73%** on the competition test set; 7th nationally, 1 of 5 finalists | [write-up and code](https://github.com/Pimnapat25/thai-meeting-asr-whisper) |
-| GSMaP rainfall bias correction (HII & AIAT) | XGBoost and a graph neural network over 495 rain stations; team won | [write-up and code](https://github.com/Pimnapat25/gsmap-rainfall-bias-correction) |
+| GSMaP rainfall bias correction (HII & AIAT) | XGBoost and a graph neural network over 495 rain stations; Winner | [write-up and code](https://github.com/Pimnapat25/gsmap-rainfall-bias-correction) |
 | Fresh-market demand forecasting (Super AI S5) | 7 forecasting models compared on a 21-day holdout; Chronos + WaveNet ensemble had the lowest validation MAE (**12.49** vs **18.98** for the tabular model); 1st Runner-up | [write-up and code](https://github.com/Pimnapat25/fresh-market-demand-forecasting) |
 | Thai sales-call compliance (SCBX Audio Hackathon) | Thai ASR, then LLM extraction and multi-task classifiers for 6 checklist items; 2nd Runner-up | [write-up and code](https://github.com/Pimnapat25/thai-sales-call-compliance) |
 | Liver fibrosis from elastography (CU & AIAT) | CNN regressors (ImageNet and RadImageNet) and a MedGemma LoRA run; 2nd Runner-up | [write-up and code](https://github.com/Pimnapat25/liver-fibrosis-te-regression) |
