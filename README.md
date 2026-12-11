@@ -12,7 +12,7 @@
 
 Computer Engineering student at Chulalongkorn University. I build AI prototypes, test them against a baseline, and ship the ones that hold up.
 
-[**Check out my Porfolio webiste** 👉]([https://pimnapat25.github.io/Profile_website/](https://patty-pimnapat.vercel.app/))
+[**Check out my Porfolio webiste** 👉](https://patty-pimnapat.vercel.app/)
 
 ## 𝗘𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝘀
 
